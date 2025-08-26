@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Translator - AI-Powered Language Translation</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Interactive Background -->
+    <div class="background-effect" id="backgroundEffect"></div>
+    
+    <div class="container">
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+      
+      <!-- App Header -->
+      <div class="app-header">
+        <h1 class="app-title">Smart Translator</h1>
+        <p class="app-subtitle">AI-Powered Language Translation with Real-time Speech</p>
+      </div>
+      
+      <div class="wrapper">
+        <div class="text-input">
+          <textarea
+            id="from"
+            class="from-text"
+            placeholder="Enter text to translate..."
+            name="from-text"
+          ></textarea>
+          <textarea id="to" class="to-text" name="to-text" readonly placeholder="Translation will appear here..."></textarea>
+        </div>
+        
+        <ul class="controls">
+          <!-- Language Selection Row -->
+          <li class="language-row">
+            <div class="language-selector">
+              <select id="fromLanguage"></select>
+            </div>
+            
+            <button class="exchange" id="exchangeBtn" title="Swap languages">
+              <i class="fa-solid fa-arrow-right-arrow-left"></i>
+            </button>
+            
+            <div class="language-selector">
+              <select id="toLanguage"></select>
+            </div>
+          </li>
+          
+          <!-- Action Buttons Row -->
+          <li class="action-buttons">
+            <button class="action-button" id="fromCopy" title="Copy source text">
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            
+            <button class="action-button" id="fromSpeak" title="Listen to source text">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+            
+            <button class="action-button" id="toCopy" title="Copy translation">
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            
+            <button class="action-button" id="toSpeak" title="Listen to translation">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+      
+      <button id="translateBtn">Translate Text</button>
+    </div>
+
+    <script src="languages.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
